@@ -1,3 +1,5 @@
+
+
 # Smart Chunker 项目
 
 # 项目概述
@@ -37,7 +39,7 @@ RAG（Retrieval-Augmented Generation）系统中的文本预处理
     （可根据需要添加）
 
 ## 配置说明
-API Key 与 Base URL在 llm_client.py 中，或通过环境变量配置 Aliyun DashScope 兼容模式：
+API Key 与 Base URL在 agentic_chunker.py 中，或通过环境变量配置 Aliyun DashScope 兼容模式：
 
     client = OpenAI(
         api_key="sk-xxx",  # 替换为实际 API Key
